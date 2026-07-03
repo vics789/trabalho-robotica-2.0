@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Projeto</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Meu primeiro site</h1>
+    <p>Bem-vindo ao meu projeto!</p>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Mundo Musical</title>
+</head>
+<body>
+
+    <header>
+        <h1>🎵 Meu Mundo Musical</h1>
+        <p>Um espaço dedicado às músicas que mais gosto.</p>
+    </header>
+
+    <!-- Escolhi a tag <main> porque ela representa o conteúdo principal da página, deixando a estrutura mais organizada e semântica. -->
+    <main>
+
+        <section>
+            <h2>Minhas músicas favoritas</h2>
+
+            <p>• purple rain - Prince</p>
+            <p>• telephone - Lady Gaga</p>
+            <p>• Eyeless - Slipknot</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto desenvolvido para a Alura.</p>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Mundo Musical</title>
+
+    <style>
+        body {
+            background-color: #000;
+            color: #d8b4fe;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #5b21b6, #7e22ce);
+            color: white;
+            padding: 30px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        main {
+            padding: 30px;
+        }
+
+        section {
+            background-color: #181818;
+            width: 70%;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #7e22ce;
+        }
+
+        h2 {
+            color: #c084fc;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background-color: #2a2a2a;
+            margin: 12px 0;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background-color: #7e22ce;
+            color: white;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #111;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎵 Meu Mundo Musical 🎧</h1>
+    <p>As músicas que fazem parte da minha vida.</p>
+</header>
+
+<!-- Escolhi a tag <main> porque ela representa o conteúdo principal da página e deixa o HTML mais organizado. -->
+<main>
+
+    <section>
+        <h2>🎶 Minhas músicas favoritas</h2>
+
+        <ul>
+            <li>purple rain - prince</li>
+            <li>telephone - Lady Gaga</li>
+            <li>Eyeless - Slipknot</li>
+            <li>A Nigth to Remember - Beabadoobee e Laufey</li>
+            <li>Apesar de Você - Chico Buarque</li>
+        </ul>
+
+    </section>
+
+</main>
+
+<footer>
+<img src="assets/musica.webp"
+     alt=Notas PNG , A Música, Notas PNG , O Pessoal Imagem PNG e PSD Para Download Gratuito (1).webp
+     width="400">
+<h2>Reaja às minhas músicas favoritas!</h2>
+
+<button onclick="reagir('curtidas')">👍 <span id="curtidas">0</span></button>
+
+<button onclick="reagir('coracoes')">❤️ <span id="coracoes">0</span></button>
+
+<button onclick="reagir('risadas')">😂 <span id="risadas">0</span></button>
+
+<button onclick="reagir('fogo')">🔥 <span id="fogo">0</span></button>
+
+<button onclick="reagir('musica')">🎵 <span id="musica">0</span></button>
+
+<button onclick="reagir('rock')">🤘 <span id="rock">0</span></button>
